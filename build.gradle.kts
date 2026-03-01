@@ -82,10 +82,10 @@ kotlin {
         }
         val nativeMain by getting
         val nativeTest by getting
-        val jsTest by getting {
+        val jsMain by getting {
             dependencies {
                 implementation(npm("@sqlite.org/sqlite-wasm", "3.51.2-build6"))
-                implementation(npm("copy-webpack-plugin", "13.0.1"))
+                implementation(devNpm("copy-webpack-plugin", "13.0.1"))
             }
         }
     }
