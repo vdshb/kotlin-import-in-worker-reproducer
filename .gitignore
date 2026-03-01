@@ -1,0 +1,18 @@
+*.iml
+.gradle
+.kotlin
+/.idea
+/build
+.DS_Store
+.directory
+local.properties
+
+# It's debatable keep it or hide it. Hide for now.
+yarn.lock
+
+# dependency signature check
+verification-keyring.keys
+
+# signing artifacts on publish
+signing.properties
+signing-key.gpg
